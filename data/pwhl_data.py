@@ -1,9 +1,6 @@
-from unicodedata import category
-
 from setup.session_setup import session
 from datetime import datetime as dt
 from datetime import timezone as tz
-import json
 
 
 key = '446521baf8c38984'  # API key for PWHL data. Source: https://github.com/IsabelleLefebvre97/PWHL-Data-Reference
